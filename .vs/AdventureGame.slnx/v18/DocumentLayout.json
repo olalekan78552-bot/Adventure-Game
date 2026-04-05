@@ -1,0 +1,249 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\olale\\source\\repos\\project-1-olalekan78552-bot\\AdventureGame\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E3136882-A6D5-A473-A2F8-F57D8D52D41B}|AdventureGame.Core\\AdventureGame.Core.csproj|c:\\users\\olale\\source\\repos\\project-1-olalekan78552-bot\\adventuregame\\adventuregame.core\\monster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3136882-A6D5-A473-A2F8-F57D8D52D41B}|AdventureGame.Core\\AdventureGame.Core.csproj|solutionrelative:adventuregame.core\\monster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3136882-A6D5-A473-A2F8-F57D8D52D41B}|AdventureGame.Core\\AdventureGame.Core.csproj|c:\\users\\olale\\source\\repos\\project-1-olalekan78552-bot\\adventuregame\\adventuregame.core\\maze.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3136882-A6D5-A473-A2F8-F57D8D52D41B}|AdventureGame.Core\\AdventureGame.Core.csproj|solutionrelative:adventuregame.core\\maze.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3136882-A6D5-A473-A2F8-F57D8D52D41B}|AdventureGame.Core\\AdventureGame.Core.csproj|c:\\users\\olale\\source\\repos\\project-1-olalekan78552-bot\\adventuregame\\adventuregame.core\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3136882-A6D5-A473-A2F8-F57D8D52D41B}|AdventureGame.Core\\AdventureGame.Core.csproj|solutionrelative:adventuregame.core\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3136882-A6D5-A473-A2F8-F57D8D52D41B}|AdventureGame.Core\\AdventureGame.Core.csproj|c:\\users\\olale\\source\\repos\\project-1-olalekan78552-bot\\adventuregame\\adventuregame.core\\direction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3136882-A6D5-A473-A2F8-F57D8D52D41B}|AdventureGame.Core\\AdventureGame.Core.csproj|solutionrelative:adventuregame.core\\direction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3136882-A6D5-A473-A2F8-F57D8D52D41B}|AdventureGame.Core\\AdventureGame.Core.csproj|c:\\users\\olale\\source\\repos\\project-1-olalekan78552-bot\\adventuregame\\adventuregame.core\\position.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3136882-A6D5-A473-A2F8-F57D8D52D41B}|AdventureGame.Core\\AdventureGame.Core.csproj|solutionrelative:adventuregame.core\\position.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3136882-A6D5-A473-A2F8-F57D8D52D41B}|AdventureGame.Core\\AdventureGame.Core.csproj|c:\\users\\olale\\source\\repos\\project-1-olalekan78552-bot\\adventuregame\\adventuregame.core\\tiletype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3136882-A6D5-A473-A2F8-F57D8D52D41B}|AdventureGame.Core\\AdventureGame.Core.csproj|solutionrelative:adventuregame.core\\tiletype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3136882-A6D5-A473-A2F8-F57D8D52D41B}|AdventureGame.Core\\AdventureGame.Core.csproj|c:\\users\\olale\\source\\repos\\project-1-olalekan78552-bot\\adventuregame\\adventuregame.core\\tile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3136882-A6D5-A473-A2F8-F57D8D52D41B}|AdventureGame.Core\\AdventureGame.Core.csproj|solutionrelative:adventuregame.core\\tile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3136882-A6D5-A473-A2F8-F57D8D52D41B}|AdventureGame.Core\\AdventureGame.Core.csproj|c:\\users\\olale\\source\\repos\\project-1-olalekan78552-bot\\adventuregame\\adventuregame.core\\gameengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3136882-A6D5-A473-A2F8-F57D8D52D41B}|AdventureGame.Core\\AdventureGame.Core.csproj|solutionrelative:adventuregame.core\\gameengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3136882-A6D5-A473-A2F8-F57D8D52D41B}|AdventureGame.Core\\AdventureGame.Core.csproj|c:\\users\\olale\\source\\repos\\project-1-olalekan78552-bot\\adventuregame\\adventuregame.core\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3136882-A6D5-A473-A2F8-F57D8D52D41B}|AdventureGame.Core\\AdventureGame.Core.csproj|solutionrelative:adventuregame.core\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3136882-A6D5-A473-A2F8-F57D8D52D41B}|AdventureGame.Core\\AdventureGame.Core.csproj|c:\\users\\olale\\source\\repos\\project-1-olalekan78552-bot\\adventuregame\\adventuregame.core\\weapon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3136882-A6D5-A473-A2F8-F57D8D52D41B}|AdventureGame.Core\\AdventureGame.Core.csproj|solutionrelative:adventuregame.core\\weapon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3136882-A6D5-A473-A2F8-F57D8D52D41B}|AdventureGame.Core\\AdventureGame.Core.csproj|c:\\users\\olale\\source\\repos\\project-1-olalekan78552-bot\\adventuregame\\adventuregame.core\\potion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3136882-A6D5-A473-A2F8-F57D8D52D41B}|AdventureGame.Core\\AdventureGame.Core.csproj|solutionrelative:adventuregame.core\\potion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3136882-A6D5-A473-A2F8-F57D8D52D41B}|AdventureGame.Core\\AdventureGame.Core.csproj|c:\\users\\olale\\source\\repos\\project-1-olalekan78552-bot\\adventuregame\\adventuregame.core\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3136882-A6D5-A473-A2F8-F57D8D52D41B}|AdventureGame.Core\\AdventureGame.Core.csproj|solutionrelative:adventuregame.core\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3136882-A6D5-A473-A2F8-F57D8D52D41B}|AdventureGame.Core\\AdventureGame.Core.csproj|c:\\users\\olale\\source\\repos\\project-1-olalekan78552-bot\\adventuregame\\adventuregame.core\\icharacter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3136882-A6D5-A473-A2F8-F57D8D52D41B}|AdventureGame.Core\\AdventureGame.Core.csproj|solutionrelative:adventuregame.core\\icharacter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{531F44D3-3521-E8DA-A4A9-ADF019DEA49F}|AdventureGame.Console\\AdventureGame.Console.csproj|c:\\users\\olale\\source\\repos\\project-1-olalekan78552-bot\\adventuregame\\adventuregame.console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{531F44D3-3521-E8DA-A4A9-ADF019DEA49F}|AdventureGame.Console\\AdventureGame.Console.csproj|solutionrelative:adventuregame.console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Item.cs",
+              "DocumentMoniker": "C:\\Users\\olale\\source\\repos\\project-1-olalekan78552-bot\\AdventureGame\\AdventureGame.Core\\Item.cs",
+              "RelativeDocumentMoniker": "AdventureGame.Core\\Item.cs",
+              "ToolTip": "C:\\Users\\olale\\source\\repos\\project-1-olalekan78552-bot\\AdventureGame\\AdventureGame.Core\\Item.cs",
+              "RelativeToolTip": "AdventureGame.Core\\Item.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwAYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T19:48:25.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Maze.cs",
+              "DocumentMoniker": "C:\\Users\\olale\\source\\repos\\project-1-olalekan78552-bot\\AdventureGame\\AdventureGame.Core\\Maze.cs",
+              "RelativeDocumentMoniker": "AdventureGame.Core\\Maze.cs",
+              "ToolTip": "C:\\Users\\olale\\source\\repos\\project-1-olalekan78552-bot\\AdventureGame\\AdventureGame.Core\\Maze.cs",
+              "RelativeToolTip": "AdventureGame.Core\\Maze.cs",
+              "ViewState": "AgIAALoAAAAAAAAAAAAcwFUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T20:58:26.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Position.cs",
+              "DocumentMoniker": "C:\\Users\\olale\\source\\repos\\project-1-olalekan78552-bot\\AdventureGame\\AdventureGame.Core\\Position.cs",
+              "RelativeDocumentMoniker": "AdventureGame.Core\\Position.cs",
+              "ToolTip": "C:\\Users\\olale\\source\\repos\\project-1-olalekan78552-bot\\AdventureGame\\AdventureGame.Core\\Position.cs",
+              "RelativeToolTip": "AdventureGame.Core\\Position.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T22:58:53.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Tile.cs",
+              "DocumentMoniker": "C:\\Users\\olale\\source\\repos\\project-1-olalekan78552-bot\\AdventureGame\\AdventureGame.Core\\Tile.cs",
+              "RelativeDocumentMoniker": "AdventureGame.Core\\Tile.cs",
+              "ToolTip": "C:\\Users\\olale\\source\\repos\\project-1-olalekan78552-bot\\AdventureGame\\AdventureGame.Core\\Tile.cs",
+              "RelativeToolTip": "AdventureGame.Core\\Tile.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAwwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T23:48:59.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TileType.cs",
+              "DocumentMoniker": "C:\\Users\\olale\\source\\repos\\project-1-olalekan78552-bot\\AdventureGame\\AdventureGame.Core\\TileType.cs",
+              "RelativeDocumentMoniker": "AdventureGame.Core\\TileType.cs",
+              "ToolTip": "C:\\Users\\olale\\source\\repos\\project-1-olalekan78552-bot\\AdventureGame\\AdventureGame.Core\\TileType.cs",
+              "RelativeToolTip": "AdventureGame.Core\\TileType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T23:56:07.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Direction.cs",
+              "DocumentMoniker": "C:\\Users\\olale\\source\\repos\\project-1-olalekan78552-bot\\AdventureGame\\AdventureGame.Core\\Direction.cs",
+              "RelativeDocumentMoniker": "AdventureGame.Core\\Direction.cs",
+              "ToolTip": "C:\\Users\\olale\\source\\repos\\project-1-olalekan78552-bot\\AdventureGame\\AdventureGame.Core\\Direction.cs",
+              "RelativeToolTip": "AdventureGame.Core\\Direction.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T03:03:56.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Inventory.cs",
+              "DocumentMoniker": "C:\\Users\\olale\\source\\repos\\project-1-olalekan78552-bot\\AdventureGame\\AdventureGame.Core\\Inventory.cs",
+              "RelativeDocumentMoniker": "AdventureGame.Core\\Inventory.cs",
+              "ToolTip": "C:\\Users\\olale\\source\\repos\\project-1-olalekan78552-bot\\AdventureGame\\AdventureGame.Core\\Inventory.cs",
+              "RelativeToolTip": "AdventureGame.Core\\Inventory.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T21:50:22.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Weapon.cs",
+              "DocumentMoniker": "C:\\Users\\olale\\source\\repos\\project-1-olalekan78552-bot\\AdventureGame\\AdventureGame.Core\\Weapon.cs",
+              "RelativeDocumentMoniker": "AdventureGame.Core\\Weapon.cs",
+              "ToolTip": "C:\\Users\\olale\\source\\repos\\project-1-olalekan78552-bot\\AdventureGame\\AdventureGame.Core\\Weapon.cs",
+              "RelativeToolTip": "AdventureGame.Core\\Weapon.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T20:39:10.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Monster.cs",
+              "DocumentMoniker": "C:\\Users\\olale\\source\\repos\\project-1-olalekan78552-bot\\AdventureGame\\AdventureGame.Core\\Monster.cs",
+              "RelativeDocumentMoniker": "AdventureGame.Core\\Monster.cs",
+              "ToolTip": "C:\\Users\\olale\\source\\repos\\project-1-olalekan78552-bot\\AdventureGame\\AdventureGame.Core\\Monster.cs",
+              "RelativeToolTip": "AdventureGame.Core\\Monster.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAAFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T18:34:17.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GameEngine.cs",
+              "DocumentMoniker": "C:\\Users\\olale\\source\\repos\\project-1-olalekan78552-bot\\AdventureGame\\AdventureGame.Core\\GameEngine.cs",
+              "RelativeDocumentMoniker": "AdventureGame.Core\\GameEngine.cs",
+              "ToolTip": "C:\\Users\\olale\\source\\repos\\project-1-olalekan78552-bot\\AdventureGame\\AdventureGame.Core\\GameEngine.cs",
+              "RelativeToolTip": "AdventureGame.Core\\GameEngine.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA1wGYAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T22:33:37.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Potion.cs",
+              "DocumentMoniker": "C:\\Users\\olale\\source\\repos\\project-1-olalekan78552-bot\\AdventureGame\\AdventureGame.Core\\Potion.cs",
+              "RelativeDocumentMoniker": "AdventureGame.Core\\Potion.cs",
+              "ToolTip": "C:\\Users\\olale\\source\\repos\\project-1-olalekan78552-bot\\AdventureGame\\AdventureGame.Core\\Potion.cs",
+              "RelativeToolTip": "AdventureGame.Core\\Potion.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T19:45:22.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Users\\olale\\source\\repos\\project-1-olalekan78552-bot\\AdventureGame\\AdventureGame.Core\\Player.cs",
+              "RelativeDocumentMoniker": "AdventureGame.Core\\Player.cs",
+              "ToolTip": "C:\\Users\\olale\\source\\repos\\project-1-olalekan78552-bot\\AdventureGame\\AdventureGame.Core\\Player.cs",
+              "RelativeToolTip": "AdventureGame.Core\\Player.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAiwG0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T18:12:21.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ICharacter.cs",
+              "DocumentMoniker": "C:\\Users\\olale\\source\\repos\\project-1-olalekan78552-bot\\AdventureGame\\AdventureGame.Core\\ICharacter.cs",
+              "RelativeDocumentMoniker": "AdventureGame.Core\\ICharacter.cs",
+              "ToolTip": "C:\\Users\\olale\\source\\repos\\project-1-olalekan78552-bot\\AdventureGame\\AdventureGame.Core\\ICharacter.cs",
+              "RelativeToolTip": "AdventureGame.Core\\ICharacter.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBIAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T16:56:31.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\olale\\source\\repos\\project-1-olalekan78552-bot\\AdventureGame\\AdventureGame.Console\\Program.cs",
+              "RelativeDocumentMoniker": "AdventureGame.Console\\Program.cs",
+              "ToolTip": "C:\\Users\\olale\\source\\repos\\project-1-olalekan78552-bot\\AdventureGame\\AdventureGame.Console\\Program.cs",
+              "RelativeToolTip": "AdventureGame.Console\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T22:03:04.272Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
